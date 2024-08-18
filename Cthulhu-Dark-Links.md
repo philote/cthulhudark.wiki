@@ -32,6 +32,14 @@
 * [Garrote Couture](https://www.drivethrurpg.com/product/285665/Garrote-Couture) - Fabulous models in gorgeous clothing, all trying to get to fashion week events without ruining their ensembles.
 * [Dark war](https://yopablo.itch.io/dark-war) - Originally designed for "La Desbandá 1937," it offers a generic system tailored for survival in war settings.
 * [Norse Dark](https://docs.google.com/document/d/1dpnhs4cvJM1Nma1w0bELP0Ca3gYgVSd5jOC41uEfCZ4/edit?usp=sharing) - Moves Cthulhu Dark to the WW2 era, and replaces the Cthulhu mythos with Norse legends.
+* [WaRP Dark Masquerade](https://fictoplasm.itch.io/wdm) Applying the ethos of Cthulhu Dark to Vampire the Masquerade
+* [Lacuna Dark](https://colinaut.itch.io/lacuna-dark) adapts the CD rules for the sole purpose of enhancing the personal otherworldly horror of [Lacuna Part 1 – The Creation of the Mystery and the Girl from Blue City](http://www.memento-mori.com/pdf/lacuna-part-1-second-attempt)
+* [Xenomorph Dark](https://auscape.itch.io/xenomorph-dark) for playing in the bleakness of space in the future, while pursued by an unstoppable Alien monstrosity.
+* [Ravenloft Dark](https://geeckoonthewall.itch.io/ravenloft-dark) 
+* [Vampire Dark V5](https://hiddensky.itch.io/vampire-dark-v5) a hack of CD that will bring elements of the RPG Vampire The Masquerade
+* [Travelling Dark](https://jdrakeh.itch.io/travelling-dark) Daring space travel and hard luck, inspired by Marc Miller's Traveller
+* [Blade Dark](https://raffaele-vota.itch.io/blade-dark) A hack to relive the adventures and atmospheres inspired by Blade Runner
+* [Hearth and Wandering](https://awinter.itch.io/hearth-and-wandering) for a West Marches campaign
 
 ## Settings & Scenarios
 * [Fairyland](https://www.drivethrurpg.com/product/426490/Fairyland) - In an isolated village in the Scottish Borders, a young girl disappears every three years. Several days later, the girls return, emotionless, analytical and supremely intelligent.
